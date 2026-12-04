@@ -4,7 +4,7 @@
 
 ## 本番URL
 
-https://takatsuki-hoiku-score.pages.dev/
+https://takatsuki-hoiku.hirosoft.jp/
 
 ## 注意事項
 

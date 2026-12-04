@@ -2,26 +2,27 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="google-adsense-account" content="ca-pub-3431671727790608">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>R9 高槻市 保育所点数シミュレーター</title>
     <meta name="description" content="高槻市の保育所・認定こども園の入所選考基準（令和9年度版）をもとに、利用調整の点数を簡単にシミュレーションできる非公式ツールです。基本点数から調整点数・各種特例まで完全対応。">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://takatsuki-hoiku-score.pages.dev/">
+    <link rel="canonical" href="https://takatsuki-hoiku.hirosoft.jp/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="高槻市 保育所点数シミュレーター">
     <meta property="og:title" content="R9 高槻市 保育所点数シミュレーター">
     <meta property="og:description" content="高槻市の保育所・認定こども園の入所選考基準（令和9年度版）をもとに、利用調整の点数を簡単にシミュレーションできる非公式ツールです。">
-    <meta property="og:url" content="https://takatsuki-hoiku-score.pages.dev/">
+    <meta property="og:url" content="https://takatsuki-hoiku.hirosoft.jp/">
     <meta property="og:locale" content="ja_JP">
-    <meta property="og:image" content="https://takatsuki-hoiku-score.pages.dev/og-image.png">
+    <meta property="og:image" content="https://takatsuki-hoiku.hirosoft.jp/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="R9 高槻市 保育所点数シミュレーター">
     <meta name="twitter:description" content="高槻市の保育所入所選考の点数を簡単にシミュレーションできる非公式ツールです。">
-    <meta name="twitter:image" content="https://takatsuki-hoiku-score.pages.dev/og-image.png">
+    <meta name="twitter:image" content="https://takatsuki-hoiku.hirosoft.jp/og-image.png">
 
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👶</text></svg>">
 
@@ -40,7 +41,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "高槻市 保育所点数シミュレーター",
-        "url": "https://takatsuki-hoiku-score.pages.dev/",
+        "url": "https://takatsuki-hoiku.hirosoft.jp/",
         "description": "高槻市の保育所・認定こども園の入所選考基準（令和9年度版）をもとに、利用調整の点数を簡単にシミュレーションできる非公式ツールです。",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
@@ -317,6 +318,12 @@
         <p style="margin-top: 2rem; color: #666; text-align: center;">
             <small>※本ツールは目安を計算する非公式シミュレーターです。シンプルにするため稀な例外ケース等は省いており、計算結果について一切の責任を負いません。正確な点数は必ず高槻市の最新の入所案内（PDF）および窓口にてご確認ください。</small>
         </p>
+
+        <footer style="margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid #ddd; text-align: center; font-size: 0.85rem; color: #666;">
+            運営：<a href="https://www.hirosoft.jp/">ひろソフト</a>
+            ｜ <a href="/privacy.html">プライバシーポリシー</a>
+            ｜ お問い合わせ：<a href="mailto:contact@hirosoft.jp">contact@hirosoft.jp</a>
+        </footer>
     </main>
 
     <script>
@@ -557,7 +564,7 @@
             breakdownHtml += `<div class="breakdown-total"><span>総合計</span><span>${total}点</span></div>`;
             document.getElementById('score_breakdown').innerHTML = breakdownHtml;
 
-            const pageUrl = "https://takatsuki-hoiku-score.pages.dev/";
+            const pageUrl = "https://takatsuki-hoiku.hirosoft.jp/";
             const shareText = `高槻市 保育所点数シミュレーターで計算したら ${total}点 でした！`;
             document.getElementById('share_line').href = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(shareText)}`;
             document.getElementById('share_x').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(pageUrl)}`;

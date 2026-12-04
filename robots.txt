@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://takatsuki-hoiku-score.pages.dev/sitemap.xml
+Sitemap: https://takatsuki-hoiku.hirosoft.jp/sitemap.xml
