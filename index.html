@@ -139,16 +139,18 @@
             </fieldset>
 
             <fieldset>
-                <legend><strong>今時点で保護者全員が育休中ですか？</strong></legend>
+                <legend><strong>今時点で産休・育休中の保護者はいますか？</strong></legend>
                 <label><input type="radio" name="all_leave" value="no" checked> いいえ</label>
-                <label><input type="radio" name="all_leave" value="yes"> はい（全員育休中）</label>
+                <label><input type="radio" name="all_leave" value="yes"> はい（1人でも産休・育休中）</label>
             </fieldset>
 
             <div id="leave_yes_area" class="hidden" style="margin-left: 1.5rem; border-left: 3px solid #ccc; padding-left: 1rem;">
+                <p><small>※産休・育休中は、一時保育の利用による加点（育児休業期間は除く）と待機年数の加点（育休の場合はリセット）は対象外です。</small></p>
                 <fieldset>
-                    <legend><strong>保育所入所に伴い、保護者全員が職場復帰しますか？</strong></legend>
+                    <legend><strong>入所する月のうちに、産休・育休を終えて職場復帰しますか？</strong></legend>
+                    <small>※雇用契約の継続が必要です。もう一方の保護者が働いていても対象です。</small><br>
                     <label><input type="radio" name="will_return" value="no" checked> いいえ</label>
-                    <label><input type="radio" name="will_return" value="yes"> はい（全員復帰する）</label>
+                    <label><input type="radio" name="will_return" value="yes"> はい（入所月中に復帰する）</label>
                 </fieldset>
                 <fieldset id="class_age_area" class="hidden">
                     <legend><strong>入所するクラス年齢は？</strong></legend>
@@ -455,7 +457,7 @@
                 if (willReturn) {
                     const classAgeScore = parseInt(document.getElementById('class_age').value) * 2;
                     total += classAgeScore;
-                    breakdownHtml += addRow('育休復帰加点（クラス年齢×2）', classAgeScore);
+                    breakdownHtml += addRow('産休・育休からの職場復帰加点（クラス年齢×2）', classAgeScore);
                 }
             } else {
                 const tempCareScore = parseInt(document.getElementById('temp_care').value);
